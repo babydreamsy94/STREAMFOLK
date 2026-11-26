@@ -128,6 +128,7 @@ All normal operation uses `streamfolk.analytics.*`; there are no legacy-key writ
 
 - **Compilation errors:** use 1.0.7 stable, check the References list with Find Refs, and read your platform notes. Include System/System.Core plus Newtonsoft.Json, and System.Net.Http for Attendance Tracker. System.Net namespaces are supplied by System.dll; an extra System.Net.dll is not required.
 - **No start/end report:** enable the actions, verify their Stream Online/Offline triggers and connected broadcaster, and inspect Action History/logs. End must execute its summary module before its archive module.
+- **Chat modes don’t change at stream start or end:** Automatic chat mode changes are off by default. To enable them, set `ManageChatModes` to `true` in the **Execute C# Code** sub-actions for both **Stream Start Protocols** and **Stream End Protocols**, then compile and save both. Start turns off emote-only, subscriber-only, and slow mode. End clears chat and turns on emote-only, subscriber-only, and 120-second slow mode. Leave the setting off if you manage chat modes yourself. The pinned welcome message works independently of this setting.
 - **Duplicate welcome:** keep only the Attendance Tracker First Words route; remove a manually added independent trigger from Bot Welcomer.
 - **Duplicate counters:** disable the older duplicate tracker/action set. Do not import both platform packages.
 - **Missing quiet attendee:** Present Viewers is an incomplete observable signal. An Attendance Check reward provides a manual fallback.
