@@ -137,9 +137,9 @@ All normal operation uses `streamfolk.analytics.*`; there are no legacy-key writ
 
 ## Verification
 
-See `VERIFICATION_REPORT.md` at the release root. All 32 operational modules plus the copy utility compiled against .NET Framework 4.8 reference assemblies with documented CPH test doubles. Simulations passed 1,432 assertions; report model declarations match the working migration.
+See the [October 5 v5.0 verification report](VERIFICATION_REPORT_V5.0.md) for the imports at the `v5.0` tag. Offline tests passed **1,432 assertions**: 1,410 for workflows and migration, and 22 for public defaults and broadcaster authorization. A separate package audit passed 517 checks. The C# modules and copy utility compiled against .NET Framework 4.8 reference assemblies with Streamer.bot API test doubles.
 
-This package was assembled and checked programmatically. It has not been imported into a native Windows/Wine Streamer.bot instance in this environment, and live Twitch, Stream Deck, pinning, and SMS services were not exercised here. Complete the local import/compile and short-stream check above. Linux/Wine remains experimental according to Streamer.bot.
+These checks did not include a native Streamer.bot import or live Twitch, Stream Deck, pinning, or SMS tests. Complete the local import, compilation, and short-stream checks above before relying on the package live. The [September verification report](VERIFICATION_REPORT.md) covers an earlier build.
 
 ## Official references
 
